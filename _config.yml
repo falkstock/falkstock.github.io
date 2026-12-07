@@ -1,0 +1,147 @@
+# Site
+repository: falkstock/falkstock.github.io #Git repository where your resume will be hosted, only required if you are hosting on GitHub (eg. sproogen/modern-resume-theme)
+# favicon: Directory of your favicon (eg. images/favicon.ico)(optional)
+
+# Content configuration version
+version: 2
+
+# Personal info
+name: Falk Stock
+title: PhD Researcher
+email: falk.stock@hci.uni-hannover.de
+# email_title: Email (Email title override)
+# phone: 
+# phone_title: Phone (Phone title override)
+#website: https://www.pi.uni-hannover.de/hci/personenverzeichnis/falk-stock
+#website_title: Leibniz University Hannover
+
+# Dark Mode (true/false/never)
+darkmode: true
+
+# Social links
+#twitter_username: jekyllrb
+github_username:  falkstock
+#stackoverflow_username: "00000001"
+#dribbble_username: jekyll
+#facebook_username: jekyll
+#flickr_username: jekyll
+#instagram_username: jekyll
+linkedin_username: falk-stock
+#xing_username: jekyll
+#pinterest_username: jekyll
+#youtube_username: jekyll
+orcid_username: 0009-0009-0956-392X
+googlescholar_username: 4xwcQaMAAAAJ
+
+# Additional icon links
+#additional_links:
+#- title: Link name
+#  icon: Font Awesome brand icon name (eg. fab fa-twitter) (https://fontawesome.com/icons?d=gallery&s=brands&m=free)
+#  url: Link url (eg. https://google.com)
+# - title: another link
+#   icon: font awesome brand icon name (eg. fab fa-twitter) (https://fontawesome.com/icons?d=gallery&s=brands&m=free)
+#   url: Link url (eg. https://google.com)
+
+# Google Analytics and Tag Manager
+# Using more than one of these may cause issues with reporting
+# gtm: "GTM-0000000"
+# gtag: "UA-00000000-0"
+# google_analytics: "UA-00000000-0"
+
+# About Section
+# about_title: About Me (Use this to override about section title)
+about_profile_image: images/profile.jpg
+about_content: | # this will include new lines to allow paragraphs
+  Hello there! My name is Falk Stock and I am a PhD researcher at Leibniz University Hannover, working in the field of Human-Computer Interaction (HCI).
+
+  My research interests include augmented reality (AR) smart glasses and their context-aware applications in social settings, especially physical gaming scenarios.
+
+content:
+#   - title: Projects # Title for the section
+#     layout: list # Type of content section (list/text)
+#     content:
+#       - layout: left
+#        border: weak  # Value of `weak` will display a weak border below this item. # Any 
+#                      # other value (or no value) means no border will be displayed
+#        title: Project name
+#        link: Link to project (eg. sproogen.github.io/modern-resume-theme)(optional)
+#        link_text: Link Text
+#        additional_links:
+#          - title:  Github page for project (eg. sproogen/modern-resume-theme)
+#            icon: fab fa-github
+#            url: Link to project (eg. sproogen.github.io/modern-resume-theme)(optional)
+#          - title:  Github page for project (eg. sproogen/modern-resume-theme)
+#            icon: fab fa-github
+#            url: Link to project (eg. sproogen.github.io/modern-resume-theme)(optional)
+#        quote: >
+#          Short overview of the project (optional)
+#        description: | # this will include new lines to allow paragraphs
+#         Description about the work on/with the project
+  - title: Experience
+    layout: list
+    content:
+      - layout: left
+        border: weak
+        title: Research Associate
+        sub_title: Human-Computer Interaction Group, Leibniz University Hannover
+        caption: Aug 2025 - Present
+      - layout: left
+        border: weak
+        title: Product Manager
+        sub_title: Systemhaus Zakaria, Hannover
+        caption: Oct 2020 - Jul 2025
+      - layout: left
+        border: weak
+        title: Student Assistant
+        sub_title: Leibniz University Hannover
+        caption: Sep 2023 - Dec 2024
+      - layout: left
+        title: Civil Service Volunteer
+        sub_title: Caritas, Wolfsburg
+        caption: Aug 2018 - Jul 2019
+  - title: Education
+    layout: list
+    content:
+      - layout: left
+        border: weak
+        sub_title: Leibniz University Hannover
+        title: Dr. rer. nat., Human-Computer Interaction
+        caption: Aug 2025 - Present
+      - layout: left
+        border: weak
+        sub_title: Leibniz University Hannover
+        title: Master's degree, Computer Science
+        caption: Apr 2023 - May 2025
+      - layout: left
+        border: weak
+        sub_title: Leibniz University Hannover
+        title: Bachelor's degree, Computer Science
+        caption: Oct 2019 - Feb 2023
+
+# Footer
+footer_show_references: false
+references_title:
+
+# Build settings
+# theme: modern-resume-theme (Use this is you are hosting your resume yourself)
+remote_theme: sproogen/modern-resume-theme
+
+sass:
+  sass_dir: _sass
+  style: compressed
+
+plugins:
+ - jekyll-seo-tag
+
+exclude : [
+  "Gemfile",
+  "Gemfile.lock",
+  "node_modules",
+  "vendor/bundle/",
+  "vendor/cache/",
+  "vendor/gems/",
+  "vendor/ruby/",
+  "lib/",
+  "scripts/",
+  "docker-compose.yml",
+  ]
